@@ -1,0 +1,319 @@
+{
+ "address": "0xDef1C0ded9bec7F1a1670819833240f027b25EfF",
+ "label": "0x Exchange Proxy",
+ "chain": "ethereum",
+ "grade": "B",
+ "summary": "No standard upgrade path, but an unrecognised contract owns its admin functions.",
+ "controller": {
+  "address": "0x618F9C67CE7Bf1a50afa1E7e0238422601b0ff6e",
+  "kind": "contract",
+  "label": "contract"
+ },
+ "movableUsd": 31132991,
+ "wallets": 41842,
+ "livePairs": 70806,
+ "unlimitedLivePairs": 56043,
+ "unpricedPairs": 30794,
+ "approvalEvents": 6923799,
+ "eventNonzeroPairs": 1798273,
+ "unverifiedPairs": 0,
+ "topTokens": [
+  {
+   "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   "symbol": "USDC",
+   "usd": 16118869,
+   "wallets": 7347
+  },
+  {
+   "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+   "symbol": "WBTC",
+   "usd": 4645019,
+   "wallets": 560
+  },
+  {
+   "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+   "symbol": "USDT",
+   "usd": 3791471,
+   "wallets": 2744
+  },
+  {
+   "address": "0x6B175474E89094C44Da98b954EedeAC495271d0F",
+   "symbol": "DAI",
+   "usd": 1169243,
+   "wallets": 1918
+  },
+  {
+   "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+   "symbol": "WETH",
+   "usd": 1133926,
+   "wallets": 1283
+  },
+  {
+   "address": "0x4a220E6096B25EADb88358cb44068A3248254675",
+   "symbol": "QNT",
+   "usd": 1122917,
+   "wallets": 38
+  },
+  {
+   "address": "0xc00e94Cb662C3520282E6f5717214004A7f26888",
+   "symbol": "COMP",
+   "usd": 793372,
+   "wallets": 308
+  },
+  {
+   "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+   "symbol": "UNI",
+   "usd": 473301,
+   "wallets": 585
+  },
+  {
+   "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+   "symbol": "LINK",
+   "usd": 429601,
+   "wallets": 517
+  },
+  {
+   "address": "0x2b591e99afE9f32eAA6214f7B7629768c40Eeb39",
+   "symbol": "HEX",
+   "usd": 418548,
+   "wallets": 605
+  },
+  {
+   "address": "0xD533a949740bb3306d119CC777fa900bA034cd52",
+   "symbol": "CRV",
+   "usd": 227347,
+   "wallets": 459
+  },
+  {
+   "address": "0xae7ab96520DE3A18E5e111B5EaAb095312D7fE84",
+   "symbol": "stETH",
+   "usd": 118771,
+   "wallets": 249
+  },
+  {
+   "address": "0x4e3FBD56CD56c3e72c1403e103b45Db9da5B9D2B",
+   "symbol": "CVX",
+   "usd": 80035,
+   "wallets": 220
+  },
+  {
+   "address": "0x95aD61b0a150d79219dCF64E1E6Cc01f0B64C4cE",
+   "symbol": "SHIB",
+   "usd": 71877,
+   "wallets": 559
+  },
+  {
+   "address": "0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9",
+   "symbol": "AAVE",
+   "usd": 68102,
+   "wallets": 421
+  }
+ ],
+ "topWallets": [
+  {
+   "address": "0xe2c6013e386c4117f4AD468Be7DFa32B0683F6ce",
+   "usd": 2271347
+  },
+  {
+   "address": "0x297946c26171008BA8c0e5642814b5Fe6b842Ab7",
+   "usd": 1558194
+  },
+  {
+   "address": "0xdCA313c4Df33c2142B2aDf202D6AbF4Fa56e1d41",
+   "usd": 1383621
+  },
+  {
+   "address": "0x31Da06AE5357b37D68f106c7Ef58d575b06594Fa",
+   "usd": 1243650
+  },
+  {
+   "address": "0x19BA3570b57B8B1e09DF312c5316d719491fBD60",
+   "usd": 1130511
+  },
+  {
+   "address": "0xcb65A0D953852c007e4Fbff544dCab27ab66fc11",
+   "usd": 1107092
+  },
+  {
+   "address": "0xB193Da6F9F2252BE679fd5b020C22DEd01f4eC8D",
+   "usd": 809744
+  },
+  {
+   "address": "0x3F3E305C4Ad49271EBDA489dd43d2c8F027d2D41",
+   "usd": 792430
+  },
+  {
+   "address": "0x28a55C4b4f9615FDE3CDAdDf6cc01FcF2E38A6b0",
+   "usd": 790959
+  },
+  {
+   "address": "0x8DdD05C04EeD7AD151BC72696c3e483368Bf9c91",
+   "usd": 585676
+  },
+  {
+   "address": "0xF2aBa42dCfF6f912A2A6B4a52c279ad3246b17B9",
+   "usd": 558584,
+   "isContract": false
+  },
+  {
+   "address": "0x3bb52B3101324197d765c7E27e79C6b0b5BE8BaB",
+   "usd": 489542
+  },
+  {
+   "address": "0xe76F4CC63075BB180a361693dF276b0cd29E6182",
+   "usd": 488405
+  },
+  {
+   "address": "0x0F763341b448bb0f02370F4037FE4A2c84c9283f",
+   "usd": 478716
+  },
+  {
+   "address": "0xd8d6BE6Bf9878Bf62A7EFEC03c1FFA716a63482A",
+   "usd": 383021
+  },
+  {
+   "address": "0xC97B801D7Fcd885C332AD771071D83FA4c640ca0",
+   "usd": 371680
+  },
+  {
+   "address": "0xB53349160E38739B37E4BbfCf950Ed26e26FcB41",
+   "usd": 368855
+  },
+  {
+   "address": "0x2302F244a614b0C3e9fd0AFf321f98786c7162e7",
+   "usd": 367124
+  },
+  {
+   "address": "0x698B9D56AbeC3FAA97FfCE6478A4c7dDBAdD4116",
+   "usd": 353210
+  },
+  {
+   "address": "0x1b0c14b60A4948907eC3111c511F9E022c379810",
+   "usd": 338542
+  },
+  {
+   "address": "0x17e73b8AE9cbe8867dCa9d4815eaFaB7B1c7c131",
+   "usd": 329984
+  },
+  {
+   "address": "0x5DF6a71c62895B22B73C4fd5D015526876819366",
+   "usd": 326911
+  },
+  {
+   "address": "0x70031213C95DeECfa44a6C438BcA25134A292eef",
+   "usd": 289777
+  },
+  {
+   "address": "0x6a5dBF2Fb5206EC8192620810C3edB6d5e62B188",
+   "usd": 281615
+  },
+  {
+   "address": "0x4A95a1Bd27bD98b4880A4AB38046bBa479298065",
+   "usd": 266349
+  },
+  {
+   "address": "0xc8510A69813750c2AC2519EE0e87154A2C3B4697",
+   "usd": 258696
+  },
+  {
+   "address": "0x1ba6B82641C77aB1Fc7Bc734C5C3628199A8967D",
+   "usd": 255422
+  },
+  {
+   "address": "0xEe650F5599Bd48F27b29B254A4C45322A755C6b4",
+   "usd": 249501
+  },
+  {
+   "address": "0xa88ba0D43B3495fdCAD528afC099654e1d779f23",
+   "usd": 200047
+  },
+  {
+   "address": "0x408847d18031C75cdf230D1bB93f3F9Afd550DE6",
+   "usd": 189007
+  },
+  {
+   "address": "0x5ef16d26dfE3E31711D5091E27d0c8150f03Daa8",
+   "usd": 183841
+  },
+  {
+   "address": "0xAAe99871b32A731dDeAEeE18517E365eBE44F395",
+   "usd": 173839,
+   "isContract": false
+  },
+  {
+   "address": "0x748c77f88B8A32915868Bb848D12C59108d7c9C7",
+   "usd": 173574
+  },
+  {
+   "address": "0x8c15E8aeA184529b6e66260e427240098c612542",
+   "usd": 158034
+  },
+  {
+   "address": "0x92C6f8F00A21A586fFD2b0D0Ed473585464724A6",
+   "usd": 149447
+  },
+  {
+   "address": "0x0468222405C1f78f80035C7a87254dF9Bb2a9381",
+   "usd": 142719
+  },
+  {
+   "address": "0xFFd68Bb1B7882019b394a4EFdD007a6E1b5Ece5e",
+   "usd": 122474
+  },
+  {
+   "address": "0xfD6231A29661100e9F7E68d37730b040E24caD28",
+   "usd": 120959,
+   "isContract": false
+  },
+  {
+   "address": "0x882249AcdD6f2E0Ed067e5c66A6667BAa7386b38",
+   "usd": 119930
+  },
+  {
+   "address": "0x524802B34cb508BE2062D02a6e1CF577c2E66fBA",
+   "usd": 116072
+  },
+  {
+   "address": "0xB8B9977A5b8920Ad74Ff3eeA8d0267D09cb86926",
+   "usd": 111316
+  },
+  {
+   "address": "0x3dBa662d484F73c7ec387376E0e8373f483D04CC",
+   "usd": 108373
+  },
+  {
+   "address": "0x7918b47759e8bCe8489F3b54Aad0eA71Ce6BDDbc",
+   "usd": 107284
+  },
+  {
+   "address": "0xA31FC28ab9BCF07f0eE6cEF5c9196494b01Ed44b",
+   "usd": 107270
+  },
+  {
+   "address": "0x20D3731362F3fA892c0D5a0585385B2E0B304A1E",
+   "usd": 107185
+  },
+  {
+   "address": "0xc2F89Ac5B83e4c23751825dc65Ac10Dce11C3EBb",
+   "usd": 104530
+  },
+  {
+   "address": "0x0F585d3a2F9D46433CCE13E68377689A73868f75",
+   "usd": 103378
+  },
+  {
+   "address": "0xAADe68890718f42fce1EF6cE1A402AEFFc0E3464",
+   "usd": 100833
+  },
+  {
+   "address": "0xe63Ba03F3399ccDbC346977482920c7F782649B9",
+   "usd": 100434
+  },
+  {
+   "address": "0x24c104d12Ee3C35B82a7328eD980FD200ed8A700",
+   "usd": 99981
+  }
+ ],
+ "block": 26563426,
+ "updatedAt": "2026-12-05T13:20:01.905Z"
+}
