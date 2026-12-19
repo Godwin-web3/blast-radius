@@ -1,0 +1,326 @@
+{
+ "address": "0x6352a56caadC4F1E25CD6c75970Fa768A3304e64",
+ "label": "OpenOcean Exchange",
+ "chain": "ethereum",
+ "grade": "F",
+ "summary": "Upgradeable. One EOA (via ProxyAdmin) can swap the code.",
+ "controller": {
+  "address": "0xf4ecfcbeE7469f6479956E80854ee9407D85C25A",
+  "kind": "eoa",
+  "label": "Single EOA via ProxyAdmin"
+ },
+ "movableUsd": 6527914,
+ "wallets": 11416,
+ "livePairs": 16303,
+ "unlimitedLivePairs": 5960,
+ "unpricedPairs": 6075,
+ "approvalEvents": 659993,
+ "eventNonzeroPairs": 101335,
+ "unverifiedPairs": 0,
+ "topTokens": [
+  {
+   "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   "symbol": "USDC",
+   "usd": 2018142,
+   "wallets": 2230
+  },
+  {
+   "address": "0x5086bf358635B81D8C47C66d1C8b9E567Db70c72",
+   "symbol": "reUSD",
+   "usd": 951504,
+   "wallets": 5
+  },
+  {
+   "address": "0x6B175474E89094C44Da98b954EedeAC495271d0F",
+   "symbol": "DAI",
+   "usd": 917346,
+   "wallets": 112
+  },
+  {
+   "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+   "symbol": "USDT",
+   "usd": 765481,
+   "wallets": 1586
+  },
+  {
+   "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+   "symbol": "WBTC",
+   "usd": 546010,
+   "wallets": 51
+  },
+  {
+   "address": "0xae7ab96520DE3A18E5e111B5EaAb095312D7fE84",
+   "symbol": "stETH",
+   "usd": 228713,
+   "wallets": 1681
+  },
+  {
+   "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+   "symbol": "WETH",
+   "usd": 224292,
+   "wallets": 289
+  },
+  {
+   "address": "0x6982508145454Ce325dDbE47a25d4ec3d2311933",
+   "symbol": "PEPE",
+   "usd": 186684,
+   "wallets": 50
+  },
+  {
+   "address": "0x4e3FBD56CD56c3e72c1403e103b45Db9da5B9D2B",
+   "symbol": "CVX",
+   "usd": 173357,
+   "wallets": 20
+  },
+  {
+   "address": "0xF21A2e258b8dD490d0165fa11Bcf2F97BB557c77",
+   "symbol": "SOLX",
+   "usd": 77864,
+   "wallets": 4
+  },
+  {
+   "address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+   "symbol": "cbBTC",
+   "usd": 47123,
+   "wallets": 5
+  },
+  {
+   "address": "0x808507121B80c02388fAd14726482e061B8da827",
+   "symbol": "PENDLE",
+   "usd": 45160,
+   "wallets": 19
+  },
+  {
+   "address": "0xD31a59c85aE9D8edEFeC411D448f90841571b89c",
+   "symbol": "SOL",
+   "usd": 44517,
+   "wallets": 10
+  },
+  {
+   "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+   "symbol": "LINK",
+   "usd": 38769,
+   "wallets": 57
+  },
+  {
+   "address": "0x1aBaEA1f7C830bD89Acc67eC4af516284b1bC33c",
+   "symbol": "EURC",
+   "usd": 31290,
+   "wallets": 6
+  }
+ ],
+ "topWallets": [
+  {
+   "address": "0xDce1Dd909D88fFDA186dC9913A04984C6a3F8266",
+   "usd": 915609
+  },
+  {
+   "address": "0x26D20f830c7E2Ad30346DF7704e3531cd65863a1",
+   "usd": 870312
+  },
+  {
+   "address": "0x65A8F07Bd9A8598E1b5B6C0a88F4779DBC077675",
+   "usd": 666399
+  },
+  {
+   "address": "0xCfF5d843D09d38aF43F969fabA55EC03D8577a27",
+   "usd": 182562
+  },
+  {
+   "address": "0xA0b23e0F09B70828574Eb5C0e9Ab4d95d929df47",
+   "usd": 179039
+  },
+  {
+   "address": "0xb4982F934dB398cD4e1F24A581ebdf5df9bA4069",
+   "usd": 173540
+  },
+  {
+   "address": "0xcEf78991Df18B131eED7bBf91C3C7da2e78338e5",
+   "usd": 129630
+  },
+  {
+   "address": "0xc17D15DBe2483989f655a61d7B8f0CC6931E6d7A",
+   "usd": 117136
+  },
+  {
+   "address": "0xe4B22CAcecD1710024884451702D09F3Aa36Fd86",
+   "usd": 101719,
+   "isContract": false
+  },
+  {
+   "address": "0xAF92CA9Dc4fd243dF6A0be70cE5FF9409acD63aF",
+   "usd": 100554
+  },
+  {
+   "address": "0x7A53f94B0D513Bbe62b22a55431539053644c3Cc",
+   "usd": 99537
+  },
+  {
+   "address": "0x8ACBE646e2B8A890c560133Ed8bdCaAFa007f3E6",
+   "usd": 81441
+  },
+  {
+   "address": "0x7b7E66Ef85a77Bbd7344BF3E7b3c8Ee274C98F44",
+   "usd": 79986
+  },
+  {
+   "address": "0xcD71b768A628386A6F384b9DD55c2905932F378C",
+   "usd": 76883
+  },
+  {
+   "address": "0x7db0Db8Ae944833F71D0B61D53b30Bfe445237a2",
+   "usd": 76180
+  },
+  {
+   "address": "0x044dD62cdB78EB4129Fe93cC1fa017f161a9C7BF",
+   "usd": 74935
+  },
+  {
+   "address": "0xe29300C00618DD16C9D332f899B71F4362Be6B1d",
+   "usd": 70143
+  },
+  {
+   "address": "0x4D9A4a9Ee2a6b820f831021ACfBCB4fb08cde2B8",
+   "usd": 62948
+  },
+  {
+   "address": "0xDC6a112C8BFcCfA46Db464ccEE7daa9669e97565",
+   "usd": 61410
+  },
+  {
+   "address": "0xA6e2Dc44418F5ad213C86db4dbB203A59d13C49F",
+   "usd": 53707
+  },
+  {
+   "address": "0x1834084FeB0505f9A0822CD725cE58f114C958D2",
+   "usd": 50991
+  },
+  {
+   "address": "0x0C4085d8E714CA77aC5F46CD2b80A92d238A7CD3",
+   "usd": 47122,
+   "isContract": false
+  },
+  {
+   "address": "0xe4DB8Dd92bF14F9F7136BBFf206B6357e73e2E83",
+   "usd": 44390
+  },
+  {
+   "address": "0x847c944F5B9B38F0c5331580cEA67a7f1eC17388",
+   "usd": 42032,
+   "isContract": false
+  },
+  {
+   "address": "0x849FC842959fAC39d976E8aDA7734654eB97BD09",
+   "usd": 41832
+  },
+  {
+   "address": "0xCb8B13d0e64E114434406119f5dD0a4fC216CDC3",
+   "usd": 38139
+  },
+  {
+   "address": "0x60E6E7fBac077924e43D5b9484263Bb9D65D798B",
+   "usd": 35346
+  },
+  {
+   "address": "0x0c14856DAF2970AD70a359146cdBB453d0C0730e",
+   "usd": 34351
+  },
+  {
+   "address": "0x844d195B4c341786a776774C62B58B502653BAb0",
+   "usd": 31257
+  },
+  {
+   "address": "0xABC508DdA7517F195e416d77C822A4861961947a",
+   "usd": 29995
+  },
+  {
+   "address": "0x5d3C24A524d8EF0186eAa0812aBdAc2992eCBc10",
+   "usd": 29993
+  },
+  {
+   "address": "0xc705337e20b1dfe87649f80a019c7DB116F2873d",
+   "usd": 28308
+  },
+  {
+   "address": "0xf9135BAC6634583d75B16a0Fdfd60cfC710977B3",
+   "usd": 26206
+  },
+  {
+   "address": "0xDb498825Fcd48eB5150481218A061f7ff22c8311",
+   "usd": 26003
+  },
+  {
+   "address": "0x6A9B9fFC89555899227b753d7eD2fEBA97DfeF46",
+   "usd": 23901,
+   "isContract": false
+  },
+  {
+   "address": "0x4d93f92A36471734111eba8b1CC1615b39b90E91",
+   "usd": 23590
+  },
+  {
+   "address": "0x00897e2D7168165B81558C3CD9257eFb007F2410",
+   "usd": 22943,
+   "isContract": false
+  },
+  {
+   "address": "0xC6BF059aABEf5668c32eBeef3DAe82E59d4EbC4A",
+   "usd": 22587
+  },
+  {
+   "address": "0x0b4E2F4757B6B1aD6833b0E4F12BEDC713AD4C0C",
+   "usd": 21508,
+   "isContract": false
+  },
+  {
+   "address": "0x212D72267398D5a67a575Df4F6575Cfdb7ed4Da1",
+   "usd": 20678
+  },
+  {
+   "address": "0x8bF3c2D4a765d8De430D498FE745334010AeAFB8",
+   "usd": 19855
+  },
+  {
+   "address": "0x76a2b64876BCaf9A853C3d0FDb8fee5Bc670c559",
+   "usd": 19778,
+   "isContract": false
+  },
+  {
+   "address": "0x572830f18f941Fe8bC92f2f5264Cc974C03E8CD1",
+   "usd": 19631
+  },
+  {
+   "address": "0x7f5674bc1CfD438Af00DdE5A02df3CdC345eAD5a",
+   "usd": 19310
+  },
+  {
+   "address": "0x5275817b74021E97c980E95EdE6bbAc0D0d6f3a2",
+   "usd": 19053
+  },
+  {
+   "address": "0x6e129567f1989ec92c7f59536C243F6A68b05aCa",
+   "usd": 17769,
+   "isContract": false
+  },
+  {
+   "address": "0xce65a2b43eFCcd13D7a7adF2ffb0C72aCDE0B2F1",
+   "usd": 17584
+  },
+  {
+   "address": "0x7f9C8843926De4b2eA6cBf9381F9f2FA81C58ed6",
+   "usd": 17188
+  },
+  {
+   "address": "0x8CF3D5A66Ba8C23C1EcFfAb15892ea5b020c0BdB",
+   "usd": 16929,
+   "isContract": false
+  },
+  {
+   "address": "0x978eF7a0d509FF99320ECc08fc4cF13E11f04828",
+   "usd": 16373,
+   "isContract": false
+  }
+ ],
+ "block": 26664247,
+ "updatedAt": "2026-12-19T12:04:34.943Z"
+}
